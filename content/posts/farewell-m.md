@@ -12,7 +12,7 @@ Apparently, this method also works if you just write this as a letter and send i
 
 I lost my friend **M** over five weeks ago. Three days after receiving this information - I gave myself four weeks to completely avoid thinking about it. I didn't avoid it completely, but I avoided it a fair bit.
 
-_**M did this of their own will**_. I've tried writing this sentence in a bunch of ways - but only this version makes me not bawl my eyes out.
+_**M did this of their own will**_. I've tried writing this sentence in a bunch of ways - but only this version makes me svoid that lump in my throat.
 
 I had known **M** for the better part of a decade. We weren't very close, but we maintained an honest and consistent friendship. A couple days before their death, we hung out for an extended period of time. We _hung out_. **M** shared about life. Some setbacks, some pains. Some hopes, some aspirations – maybe ambitions. Some loss and some grief. I shared also shared some. Some platitudes, too. Promises were made to be more intentional and consistent in our connection.
 
