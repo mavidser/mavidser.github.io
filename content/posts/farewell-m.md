@@ -8,7 +8,7 @@ I don't know if this post is a story, an opinion, or a cry for help.
 
 I don't usually post things like this. Usually it's conclusions to a series of thoughts. This time, I am smack-dab in the middle of those thoughts, and I am doing a conventionally recommended way of dealing with grief – writing about it.
 
-Apparently, this method also works if you just write this as a letter and send it into the void. But that's a level of vulnerability I'm' not ready for yet. At least not today. Maybe next week.
+Apparently, this method also works if you just write the words as a letter and send it into the void. But that's a level of vulnerability I'm not ready for yet. At least not today. Maybe next week.
 
 I lost my friend **M** over five weeks ago. Three days after receiving this information - I gave myself four weeks to completely avoid thinking about it. I didn't avoid it completely, but I avoided it a fair bit and sufficient bit.
 
@@ -25,3 +25,5 @@ When I first learned of **M**'s death, it was without detail. Just that they wer
 I think I have now glimpsed a kind of pain whose existence horrified me. I don't know how to deal with this. That is why - on Day 3 itself, I chose not to. [I know that grief comes in waves](https://www.reddit.com/r/Assistance/comments/hax0t/my_friend_just_died_i_dont_know_what_to_do/c1u0rx2/). The waves must also get smaller with time, right? Maybe I can meet the waves when they are smaller.
 
 I should have done better. I wish **M** had done better. I wish the world hadn't convinced **M** to take this step. There's perhaps a world where **M** is here and better, and perhaps that world was just one conversation away – I wish I was in that world. I wish I could have seen the pain.
+
+There's a lot that has come out of this. I
