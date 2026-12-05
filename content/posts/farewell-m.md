@@ -10,11 +10,11 @@ I don't usually post things like this. Usually it's conclusions to a series of t
 
 Apparently, this method also works if you just write this as a letter and send it into the void. But that's a level of vulnerability I'm' not ready for yet. At least not today. Maybe next week.
 
-I lost my friend **M** over five weeks ago. Three days after receiving this information - I gave myself four weeks to completely avoid thinking about it. I didn't avoid it completely, but I avoided it a fair bit.
+I lost my friend **M** over five weeks ago. Three days after receiving this information - I gave myself four weeks to completely avoid thinking about it. I didn't avoid it completely, but I avoided it a fair bit and sufficient bit.
 
-_**M did this of their own will**_. I've tried writing this sentence in a bunch of ways - but only this version makes me svoid that lump in my throat.
+_**M did this of their own will**_. I've tried writing this sentence in a bunch of ways - but this is the one that avoids forming that lump in my throat.
 
-I had known **M** for the better part of a decade. We weren't very close, but we maintained an honest and consistent friendship. A couple days before their death, we hung out for an extended period of time. We _hung out_. **M** shared about life. Some setbacks, some pains. Some hopes, some aspirations – maybe ambitions. Some loss and some grief. I shared also shared some. Some platitudes, too. Promises were made to be more intentional and consistent in our connection.
+I had known **M** for the better part of a decade. We weren't _very_ close, but we maintained an honest and consistent friendship. A couple days before their death, we hung out for an extended period of time. We _hung out_. **M** shared about life. Some setbacks, some pains. Some hopes, some aspirations – maybe ambitions. Some loss and some grief. I also shared some. Some platitudes, too. Promises were made to be more intentional and consistent in our connection.
 
 > I don't understand why avoidance gets such a bad rep as a strategy for dealing with pain. I know the common wisdom - it's not healing; it's not moving through the pain and coming out the other side; it will come out in not-good ways; etc.
 >
