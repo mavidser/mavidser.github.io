@@ -25,5 +25,3 @@ When I first learned of **M**'s death, it was without detail. Just that they wer
 I think I have now glimpsed a kind of pain whose existence horrified me. I don't know how to deal with this. That is why - on Day 3 itself, I chose not to. [I know that grief comes in waves](https://www.reddit.com/r/Assistance/comments/hax0t/my_friend_just_died_i_dont_know_what_to_do/c1u0rx2/). The waves must also get smaller with time, right? Maybe I can meet the waves when they are smaller.
 
 I should have done better. I wish **M** had done better. I wish the world hadn't convinced **M** to take this step. There's perhaps a world where **M** is here and better, and perhaps that world was just one conversation away – I wish I was in that world. I wish I could have seen the pain.
-
-There's a lot that has come out of this. I
