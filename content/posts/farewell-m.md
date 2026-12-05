@@ -18,7 +18,7 @@ I had known **M** for the better part of a decade. We weren't _very_ close, but 
 
 > I don't understand why avoidance gets such a bad rep as a strategy for dealing with pain. I know the common wisdom - it's not healing; it's not moving through the pain and coming out the other side; it will come out in not-good ways; etc.
 >
-> Dear reader – I have not been this productive in my _entire fucking life_.
+> Dear reader – I have not been this productive in my _entire fucking life_. Disappointing, honestly, but also I didn't know I could get this much work done.
 
 When I first learned of **M**'s death, it was without detail. Just that they were alive no more. The next couple of hours moved through loss, sadness, regret, consolation. Anger at them for being so careless. Rationalization to deal with this. From dust, to dust – haven't you heard it?
 
